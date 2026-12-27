@@ -1,0 +1,10 @@
+name: ara4992
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Functional Home Office Chronicler — functional home office chronicler with timeline, milestones, notes and retrospective (ARA 4992, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4992:
+    main: src/main.cr
